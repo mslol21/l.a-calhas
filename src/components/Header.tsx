@@ -18,7 +18,7 @@ const Header = () => {
     { label: 'Início', href: '#inicio' },
     { label: 'Sobre', href: '#sobre' },
     { label: 'Serviços', href: '#servicos' },
-    { label: 'Por que Nós', href: '#porque' },
+    { label: 'Trabalhos', href: '#trabalhos' },
     { label: 'Contato', href: '#contato' },
   ];
 
@@ -71,7 +71,7 @@ const Header = () => {
           {/* CTA Button */}
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="https://wa.me/5511999999999"
+              href="https://wa.me/5516999999999"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -108,7 +108,7 @@ const Header = () => {
                 </a>
               ))}
               <a
-                href="https://wa.me/5511999999999"
+                href="https://wa.me/5516999999999"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4"

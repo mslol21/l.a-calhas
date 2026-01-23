@@ -73,10 +73,13 @@ const AboutSection = () => {
               nos especializamos em fabricação e instalação de calhas, coifas industriais, rufos e 
               estruturas em aço inox.
             </p>
-            <p className="text-muted-foreground mb-6 leading-relaxed">
+            <p className="text-muted-foreground mb-4 leading-relaxed">
               Nossa equipe de profissionais qualificados está preparada para atender clientes 
               residenciais, comerciais e industriais, oferecendo soluções personalizadas com a 
               qualidade e durabilidade que você merece.
+            </p>
+            <p className="bg-accent/5 p-4 rounded-xl border-l-4 border-accent text-muted-foreground mb-6 leading-relaxed italic">
+              "A L.A. Calhas Inox fornece soluções completas em inox para obras civis e industriais da <strong>L.A. Construtora</strong> — garantindo qualidade desde a estrutura até os acabamentos."
             </p>
 
             {/* Features List */}

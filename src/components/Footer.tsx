@@ -4,16 +4,17 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const services = [
-    'Calhas e Condutores',
+    'Calhas em Inox',
     'Coifas Industriais',
-    'Rufos e Pingadeiras',
-    'Estruturas Metálicas',
+    'Limpeza de Dutos',
+    'Manutenção de Sistemas',
   ];
 
   const quickLinks = [
     { label: 'Início', href: '#inicio' },
     { label: 'Sobre', href: '#sobre' },
     { label: 'Serviços', href: '#servicos' },
+    { label: 'Trabalhos', href: '#trabalhos' },
     { label: 'Contato', href: '#contato' },
   ];
 
@@ -91,7 +92,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent" />
-                <span className="text-primary-foreground/70 text-sm">(11) 99999-9999</span>
+                <span className="text-primary-foreground/70 text-sm">(16) 99999-9999</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-accent" />
@@ -100,7 +101,7 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-accent flex-shrink-0 mt-0.5" />
                 <span className="text-primary-foreground/70 text-sm">
-                  São Paulo, SP<br />
+                  Ribeirão Preto, SP<br />
                   Atendemos toda a região
                 </span>
               </li>

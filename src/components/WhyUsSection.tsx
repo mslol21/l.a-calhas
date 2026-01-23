@@ -47,7 +47,7 @@ const WhyUsSection = () => {
             Qualidade que faz a <span className="gradient-text">diferença</span>
           </h2>
           <p className="section-subtitle mx-auto mt-4">
-            Descubra por que somos a escolha certa para seu projeto de calhas, coifas e estruturas metálicas.
+            Descubra por que somos a escolha certa para seu projeto de calhas, coifas e limpeza técnica de dutos em Ribeirão Preto.
           </p>
         </div>
 

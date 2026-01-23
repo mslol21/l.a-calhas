@@ -27,8 +27,8 @@ const ContactSection = () => {
     {
       icon: Phone,
       title: 'Telefone',
-      value: '(11) 99999-9999',
-      link: 'tel:+5511999999999',
+      value: '(16) 99999-9999',
+      link: 'tel:+5516999999999',
     },
     {
       icon: Mail,
@@ -39,7 +39,7 @@ const ContactSection = () => {
     {
       icon: MapPin,
       title: 'Endereço',
-      value: 'São Paulo, SP',
+      value: 'Ribeirão Preto, SP',
       link: '#',
     },
     {
@@ -150,7 +150,7 @@ const ContactSection = () => {
                     Resposta rápida! Clique para falar diretamente com nossa equipe.
                   </p>
                   <a
-                    href="https://wa.me/5511999999999?text=Olá! Gostaria de solicitar um orçamento."
+                    href="https://wa.me/5516999999999?text=Olá! Gostaria de solicitar um orçamento."
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -167,8 +167,8 @@ const ContactSection = () => {
             <div className="h-48 rounded-2xl overflow-hidden border border-border bg-secondary flex items-center justify-center">
               <div className="text-center text-muted-foreground">
                 <MapPin className="w-8 h-8 mx-auto mb-2 text-accent" />
-                <p className="font-medium">São Paulo, SP</p>
-                <p className="text-sm">Atendemos toda a região metropolitana</p>
+                <p className="font-medium">Ribeirão Preto, SP</p>
+                <p className="text-sm">Atendemos toda a região</p>
               </div>
             </div>
           </div>

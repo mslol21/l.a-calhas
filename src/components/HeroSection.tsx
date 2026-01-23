@@ -35,13 +35,12 @@ const HeroSection = () => {
 
           {/* Title */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-primary-foreground leading-tight mb-6 animate-fade-up delay-100">
-            Soluções em <span className="gradient-text">Calhas, Coifas</span> e Estruturas Metálicas
+            Calhas, Coifas e Dutos em <span className="gradient-text">Aço Inox sob medida</span>
           </h1>
 
           {/* Subtitle */}
           <p className="text-lg md:text-xl text-primary-foreground/80 max-w-2xl mb-8 animate-fade-up delay-200">
-            A <strong>La Calhas</strong> oferece serviços especializados em fabricação e instalação de calhas, 
-            coifas industriais, rufos e estruturas em aço inox. Qualidade e durabilidade garantidas.
+            Instalação, manutenção e limpeza profissional de calhas, coifas, filtros e sistemas de dutos para comércio, indústria e residências em <strong>Ribeirão Preto e região</strong>.
           </p>
 
           {/* CTA Buttons */}
@@ -53,13 +52,13 @@ const HeroSection = () => {
               </Button>
             </a>
             <a
-              href="https://wa.me/5511999999999"
+              href="https://wa.me/5516999999999"
               target="_blank"
               rel="noopener noreferrer"
             >
               <Button className="btn-outline text-base px-8 py-4 h-auto">
                 <Phone className="w-5 h-5 mr-2" />
-                Fale pelo WhatsApp
+                Orçamento pelo WhatsApp
               </Button>
             </a>
           </div>
